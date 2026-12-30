@@ -1,7 +1,7 @@
 package mylab.student.control;
 
 import workshop.account.exception.InsufficientBalanceException;
-
+//dasasdasdas
 public class Student {
 	// ÇÐ¹ø
 	private String studentId;
