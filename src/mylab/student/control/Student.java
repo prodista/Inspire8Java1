@@ -1,5 +1,5 @@
 package mylab.student.control;
-//sadas
+
 import workshop.account.exception.InsufficientBalanceException;
 
 public class Student {
