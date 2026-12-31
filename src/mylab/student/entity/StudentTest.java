@@ -14,11 +14,11 @@ public class StudentTest {
 			student.setName("김민수");
 			student.setMajor("컴퓨터공학");
 			student.setGrade(3);
-			
+
 			System.out.println(student.getName() + " / " + student.getMajor() + " / " + student.getGrade() + "학년");
 
 			System.out.println("5학년으로 변경");
-			
+
 			student.setGrade(5);
 
 		} catch (InvalidGradeException e) {

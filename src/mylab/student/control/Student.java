@@ -22,20 +22,20 @@ public class Student {
 		this.major = major;
 		this.grade = grade;
 	}
-	
+
 	// getter, setter method ¼±¾ð
 	public String getStudentId() {
 		return studentId;
 	}
-	
+
 	public void setStudentId(String studentId) {
 		this.studentId = studentId;
 	}
-	
+
 	public String getName() {
 		return name;
 	}
-	
+
 	public void setName(String name) {
 		this.name = name;
 	}
@@ -43,15 +43,15 @@ public class Student {
 	public String getMajor() {
 		return major;
 	}
-	
+
 	public void setMajor(String major) {
 		this.major = major;
 	}
-	
+
 	public int getGrade() {
 		return grade;
 	}
-	
+
 	public void setGrade(int grade) throws InvalidGradeException {
 		this.grade = grade;
 		if (grade > 4) {
