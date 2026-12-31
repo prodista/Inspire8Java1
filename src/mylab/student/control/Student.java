@@ -1,6 +1,6 @@
 package mylab.student.control;
 
-import workshop.account.exception.InsufficientBalanceException;
+import mylab.student.exception.InvalidGradeException;
 
 public class Student {
 	// 학번
@@ -39,7 +39,7 @@ public class Student {
 	public void setName(String name) {
 		this.name = name;
 	}
-	
+
 	public String getMajor() {
 		return major;
 	}
@@ -55,7 +55,7 @@ public class Student {
 	public void setGrade(int grade) throws InvalidGradeException {
 		this.grade = grade;
 		if (grade > 4) {
-			throw new InvalidGradeException("Error: 학년은 1~4 사이여야 합니다.");
+			throw new InvalidGradeException("학년은 1~4 사이의 값이어야 합니다.", this.grade);
 		}
 	}
 }
